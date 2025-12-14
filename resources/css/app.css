@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌌 Galaxy Background */
+body {
+    background: radial-gradient(circle at top, #0f172a 0%, #0a0f1f 60%, #000000 100%);
+}
+
+/* ⭐ Bintang */
+.bg-stars {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    background-image:
+        radial-gradient(2px 2px at 30% 40%, #ffffff 90%, transparent),
+        radial-gradient(2px 2px at 70% 80%, #ffffff 90%, transparent),
+        radial-gradient(2px 2px at 50% 90%, #ffffff 90%, transparent),
+        radial-gradient(2px 2px at 10% 20%, #ffffff 90%, transparent),
+        radial-gradient(2px 2px at 90% 30%, #ffffff 90%, transparent),
+        radial-gradient(2px 2px at 40% 60%, #ffffff 90%, transparent);
+    animation: starsMove 10s linear infinite;
+}
+
+@keyframes starsMove {
+    from { transform: translateY(0); }
+    to { transform: translateY(-300px); }
+}
+
+/* 🧊 Card Glass Glow */
+.login-card {
+    background: rgba(17, 24, 39, .85);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 35px rgba(0, 145, 255, .4);
+    border: 1px solid rgba(0, 155, 255, .25);
+    transition: .3s ease;
+}
+
+.login-card:hover {
+    box-shadow: 0 0 45px rgba(0, 180, 255, .7);
+}
+
+/* 🔵 Neon Button */
+.btn-login {
+    background: linear-gradient(90deg, #0077ff, #00d9ff);
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 22px rgba(0, 200, 255, .9);
+}
+
+/* Input */
+input {
+    background: #1e293b !important;
+    color: #fff !important;
+    border: 1px solid #334155 !important;
+}
+
+input:focus {
+    border-color: #00c6ff !important;
+    box-shadow: 0 0 12px rgba(0, 198, 255, .5);
+}
